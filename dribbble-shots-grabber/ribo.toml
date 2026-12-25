@@ -1,0 +1,7 @@
+[cell]
+name = "dribbble-shots-grabber"
+js = "./cell.js"
+
+[[bindings]]
+type = "vault"
+binding = "DRIBBBLE_TOKEN"

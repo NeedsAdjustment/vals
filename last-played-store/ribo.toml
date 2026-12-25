@@ -1,0 +1,13 @@
+[cell]
+name = "last-played-store"
+js = "./cell.js"
+
+[[bindings]]
+type = "g7"
+binding = "BUCKET"
+bucket = "last-played-store"
+
+[[bindings]]
+type = "text"
+binding = "NOW_PLAYING_URL"
+value = "https://now-playing-grabber.crawl-ae.tissue.dev/"

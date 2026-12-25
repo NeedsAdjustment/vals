@@ -1,0 +1,15 @@
+[cell]
+name = "immich-grabber"
+js = "./cell.js"
+
+[[bindings]]
+type = "vault"
+binding = "IMMICH_API_KEY"
+
+[[bindings]]
+type = "vault"
+binding = "IMMICH_SERVER_URL"
+
+[[bindings]]
+type = "vault"
+binding = "IMMICH_ALBUM_ID"

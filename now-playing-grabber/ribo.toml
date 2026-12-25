@@ -1,0 +1,15 @@
+[cell]
+name = "now-playing-grabber"
+js = "./cell.js"
+
+[[bindings]]
+type = "vault"
+binding = "spotify_client_id"
+
+[[bindings]]
+type = "vault"
+binding = "spotify_secret"
+
+[[bindings]]
+type = "vault"
+binding = "spotify_refresh"

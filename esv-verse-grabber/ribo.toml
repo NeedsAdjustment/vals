@@ -1,0 +1,7 @@
+[cell]
+name = "esv-verse-grabber"
+js = "./cell.js"
+
+[[bindings]]
+type = "vault"
+binding = "ESV_API_TOKEN"
