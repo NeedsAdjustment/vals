@@ -13,7 +13,13 @@
  *   GET /img/:id      → Original full-resolution image
  */
 
-const JSON_HEADERS = { "Content-Type": "application/json" };
+const CORS_HEADERS = {
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
+  "Access-Control-Allow-Headers": "*",
+};
+
+const JSON_HEADERS = { "Content-Type": "application/json", "Access-Control-Allow-Origin": "*" };
 
 async function immich(env, path) {
   const reqUrl = `${env.IMMICH_SERVER_URL ?? ""}/api${path}`;
@@ -63,12 +69,17 @@ async function proxyImage(env, assetId, type) {
     headers: {
       "Content-Type": res.headers.get("Content-Type") ?? "image/webp",
       "Cache-Control": "public, max-age=86400",
+      "Access-Control-Allow-Origin": "*",
     },
   });
 }
 
 export default {
   async fetch(request, env) {
+    if (request.method === "OPTIONS") {
+      return new Response(null, { status: 204, headers: CORS_HEADERS });
+    }
+
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/$/, "") || "/";
 

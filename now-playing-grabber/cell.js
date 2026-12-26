@@ -73,6 +73,18 @@ async function getNowPlaying(env) {
 
 export default {
   async fetch(request, env) {
-    return Response.json(await getNowPlaying(env));
+    if (request.method === "OPTIONS") {
+      return new Response(null, {
+        status: 204,
+        headers: {
+          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
+          "Access-Control-Allow-Headers": "*",
+        },
+      });
+    }
+    return Response.json(await getNowPlaying(env), {
+      headers: { "Access-Control-Allow-Origin": "*" },
+    });
   },
 };

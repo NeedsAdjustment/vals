@@ -66,3 +66,4 @@ ribo vault set now-playing-grabber spotify_refresh
 - Val Town `export default async (req) => Response` handlers became Tissue's `export default { async fetch(req, env) { ... } }`.
 - `Deno.env.get("X")` became the `env.X` vault binding.
 - The Spotify Cell no longer uses `node:buffer` / `npm:querystring`: it uses `btoa` and `URLSearchParams`.
+- Val Town's HTTP runtime added `Access-Control-Allow-Origin: *` to every val response; Tissue returns only the Cell's own headers. `immich-grabber`, `esv-verse-grabber` and `now-playing-grabber` now set the CORS headers (and answer `OPTIONS`) themselves, so browser calls from the site work as they did on Val Town.
