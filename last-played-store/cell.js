@@ -1,5 +1,5 @@
 /**
- * Last played track — ported from Val Town (spren/LastPlayedStore) to Tissue Cloud.
+ * Last played track — a Tissue Cloud Cell.
  *
  * Bindings:
  *   BUCKET          – g7 bucket keeping the last played track (last-played.json)

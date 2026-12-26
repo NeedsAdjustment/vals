@@ -1,5 +1,5 @@
 /**
- * Dribbble API proxy — ported from Val Town (spren/DribbbleShotsGrabber) to Tissue Cloud.
+ * Dribbble API proxy — a Tissue Cloud Cell.
  * Binding (vault): DRIBBBLE_TOKEN — a Dribbble OAuth access token.
  */
 

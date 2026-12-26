@@ -1,5 +1,5 @@
 /**
- * Random ESV verse — ported from Val Town (spren/ESVVerseGrabber) to Tissue Cloud.
+ * Random ESV verse — a Tissue Cloud Cell.
  * Binding (vault): ESV_API_TOKEN — an ESV API token (https://api.esv.org).
  */
 

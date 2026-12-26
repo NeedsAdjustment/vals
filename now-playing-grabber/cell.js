@@ -1,5 +1,5 @@
 /**
- * Spotify now-playing — ported from Val Town (spren/NowPlayingGrabber) to Tissue Cloud.
+ * Spotify now-playing — a Tissue Cloud Cell.
  * Bindings (vault): spotify_client_id, spotify_secret, spotify_refresh.
  */
 

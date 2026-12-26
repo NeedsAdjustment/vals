@@ -1,5 +1,5 @@
 /**
- * Immich Snaps Proxy — ported from Val Town (spren/ImmichGrabber) to Tissue Cloud.
+ * Immich Snaps Proxy — a Tissue Cloud Cell.
  *
  * Bindings (vault, set in Tissue):
  *   IMMICH_API_KEY    – Your Immich API key
